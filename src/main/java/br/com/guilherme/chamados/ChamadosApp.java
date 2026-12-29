@@ -148,7 +148,7 @@ public final class ChamadosApp {
 
     private static String ajuda() {
         return "Chamados TI — CLI local para estudo%n".formatted()
-                + "Uso: java -jar chamados-ti.jar <comando> [opções]%n".formatted()
+                + "Uso: java -jar build/chamados-ti.jar <comando> [opções]%n".formatted()
                 + "  registrar --titulo \"...\" --descricao \"...\" --solicitante \"...\" [--prioridade NORMAL]%n".formatted()
                 + "  listar [--status ABERTO] [--prioridade ALTA] [--termo rede]%n".formatted()
                 + "  buscar --termo \"VPN\" [--status ABERTO] [--prioridade CRITICA]%n".formatted()
