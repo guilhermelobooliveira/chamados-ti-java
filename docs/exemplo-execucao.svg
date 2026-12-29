@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="564" viewBox="0 0 1040 564">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#0b1117"/></linearGradient></defs>
+<rect width="1040" height="564" rx="22" fill="url(#bg)"/>
+<rect x="1" y="1" width="1038" height="74" rx="21" fill="#1d2935"/>
+<circle cx="32" cy="37" r="7" fill="#ff6259"/><circle cx="56" cy="37" r="7" fill="#ffbd44"/><circle cx="80" cy="37" r="7" fill="#00ca4e"/>
+<text x="520" y="44" text-anchor="middle" fill="#d1d9e0" font-family="Arial,sans-serif" font-size="16">CHAMADOS TI — TERMINAL</text>
+<text x="40" y="113" fill="#8bd5ca" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="1.8">EXEMPLO DE EXECUÇÃO</text>
+<text x="40" y="143" fill="#aab8c5" font-family="Arial,sans-serif" font-size="14">Saída real do CLI · dados totalmente fictícios · execução local</text>
+<text x="40" y="170" fill="#8ee69b" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">$ java -jar build/chamados-ti.jar registrar \</text>
+<text x="40" y="195" fill="#8ee69b" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">    --titulo &quot;VPN desconecta&quot; \</text>
+<text x="40" y="220" fill="#8ee69b" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">    --descricao &quot;A conexão cai ao acessar o ambiente de testes.&quot; \</text>
+<text x="40" y="245" fill="#8ee69b" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">    --solicitante &quot;Ana Exemplo&quot; \</text>
+<text x="40" y="270" fill="#8ee69b" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">    --prioridade ALTA</text>
+<text x="40" y="295" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Chamado registrado com sucesso.</text>
+<text x="40" y="320" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">ID: c329985d-a30a-41ca-960a-0fa232506bf1</text>
+<text x="40" y="345" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Título: VPN desconecta</text>
+<text x="40" y="370" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Descrição: A conexão cai ao acessar o ambiente de testes.</text>
+<text x="40" y="395" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Solicitante: Ana Exemplo</text>
+<text x="40" y="420" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Prioridade: ALTA</text>
+<text x="40" y="445" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Status: ABERTO</text>
+<text x="40" y="470" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Criado em: 29/12/2026 00:01</text>
+<text x="40" y="495" fill="#e7edf2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">Atualizado em: 29/12/2026 00:01</text>
+<text x="40" y="542" fill="#718292" font-family="Arial,sans-serif" font-size="12">Interface de linha de comando — não é uma captura de interface gráfica.</text>
+</svg>

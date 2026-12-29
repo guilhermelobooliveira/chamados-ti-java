@@ -60,6 +60,12 @@ Status aceitos: `ABERTO`, `EM_ANDAMENTO`, `AGUARDANDO`, `RESOLVIDO`, `FECHADO`.
 
 Prioridades aceitas: `BAIXA`, `NORMAL`, `ALTA`, `CRITICA`. Valores também aceitam espaço ou hífen no lugar de `_` (por exemplo, `EM ANDAMENTO`). Aspas são necessárias para argumentos com espaços no shell.
 
+## Exemplo visual
+
+![Exemplo de execução do CLI em um terminal](docs/exemplo-execucao.svg)
+
+A ilustração reproduz trechos de uma execução local real com dados totalmente fictícios; representa a saída do terminal, não uma interface gráfica.
+
 ## Persistência e segurança local
 
 Por padrão, os dados ficam em `~/.chamados-ti/chamados.dat` (no perfil do usuário que executa o programa). O formato é binário versionado, sem conteúdo executável. Diretório e arquivos recebem permissões POSIX somente para o proprietário (`0700` e `0600`) quando o sistema suporta POSIX. Escritas usam arquivo temporário no mesmo diretório e substituição atômica quando disponível; um arquivo de bloqueio evita gravações simultâneas conflitantes entre processos. Links simbólicos para o arquivo de dados e de bloqueio são recusados. Arquivo truncado, corrompido ou de versão desconhecida gera erro — não é silenciosamente apagado.
